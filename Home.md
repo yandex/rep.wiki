@@ -1,4 +1,4 @@
 Welcome to the REP wiki!
 
-* [Running REP](Running_docker)
+* [Running REP](https://github.com/yandex/rep/wiki/Running-REP-using-Docker)
 
