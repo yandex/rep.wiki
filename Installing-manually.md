@@ -12,6 +12,10 @@ Update pip:
 
     sudo pip install --upgrade pip
 
+Install Python dependencies:
+
+    sudo pip install -r https://github.com/yandex/rep/raw/master/requirements.txt
+
 ## REP Installation
 
 After cloning and (optionally) setting up virtual environment run:
