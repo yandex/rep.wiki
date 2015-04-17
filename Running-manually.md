@@ -1,4 +1,5 @@
 Upon successful [installation](https://github.com/yandex/rep/wiki/Installing-manually), you can start REP instance by
+
     mkdir notebook
     cd notebook
     ipython notebook --ip="*"
