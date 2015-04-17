@@ -1,4 +1,4 @@
-To install REP it may take some time and courage since it depends on plenty of stuff. No to spoil your data analytics experience we've loaded docker images with all necessary packages, so you just need to pull and run them
+To install REP it may take some time and courage since it depends on plenty of stuff. To get to your data analytics experience quickly we've loaded docker images with all the necessary packages, so you just need to pull and run them.
 
 ## Prerequisites:
 
