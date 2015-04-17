@@ -44,3 +44,4 @@ To use XGBoost library:
 1. clone https://github.com/tqchen/xgboost
 2. install it (make), add /wrapper folder to PYTHONPATH (i.e. by modifying easy-install.pth)
 
+For more detailed instructions, see https://github.com/yandex/rep/raw/master/Dockerfile
