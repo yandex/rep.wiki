@@ -8,12 +8,12 @@ To install REP it may take some time and courage since it depends on plenty of s
 ## Steps:
 1. checkout __scripts__ branch
 `git checkout scripts`
-2. Specify which directory you'd like to use for running REP: 
+2. Specify which directory (__$BASEDIR__) you'd like to use for running REP: 
 `docker/init.sh $BASEDIR`
 3. Run it: `cd $BASEDIR && ./run.sh --howto [PORT_NUM]`
-Initial run may take some time until it downloads REP images. Omit `--howto` argument if you don't need to mount howto examples.
+Initial run may take some time until it downloads REP images. Omit `--howto` argument if you don't need to mount howtos.
 4. (Linux) open <http://localhost:8080> in your browser, you will see the dashboard with howto-s notebook.
-5. (Mac) you are running it on Mac using boot2docker, instead of `localhost` use ip address provided by `boot2docker ip`
+5. (Mac) you are running it on Mac (using boot2docker), instead of `localhost` use IP address provided by `boot2docker ip`
 
 ## First steps
 
