@@ -1,0 +1,42 @@
+## Prerequisites
+
+Assuming you have clean Ubuntu 14.04:
+
+    sudo apt-get install python-dev libblas-dev libatlas-dev liblapack-dev gfortran g++
+
+Matplotlib:
+
+    sudo apt-get install libpng-dev libjpeg8-dev libfreetype6-dev
+
+Update pip:
+
+    sudo pip install --upgrade pip
+
+## REP Installation
+
+After cloning and (optionally) setting up virtual environment run:
+
+    export LC_ALL=C
+    pip install .
+
+To use uBoost and other uniforming classifiers:
+
+1. clone https://github.com/anaderi/lhcb_trigger_ml
+2. install it (pip install -e .)
+
+To use TMVA library:
+
+1. install ROOT 5.XX.XX https://root.cern.ch/drupal/content/installing-root-source
+2. add to bashrc
+
+   source PATH_TO_ROOT/libexec/thisroot.sh
+
+3. Install additional libraries to work with ROOT
+ 
+   pip install root_numpy==3.3.1 rootpy==0.7.1
+
+To use XGBoost library:
+
+1. clone https://github.com/tqchen/xgboost
+2. install it (make), add /wrapper folder to PYTHONPATH (i.e. by modifying easy-install.pth)
+
