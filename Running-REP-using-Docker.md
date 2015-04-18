@@ -16,8 +16,9 @@ Initial run may take some time until it downloads REP images. Omit `--howto` arg
 5. (Mac) you are running it on Mac (using boot2docker), instead of `localhost` use IP address provided by `boot2docker ip`
 
 ## First steps
+To get started with the framework, look at the notebooks in /howto/
 
-To to get familiar with IPython, start from **00-abc-ipython.ipynb**, **00-intro_ipython.ipynb**.<br>
-To understand how to work with ROOT: **00-intro-ROOT.ipynb**, **00-intro-ROOT_2.ipynb**.<br>
-Working with classifiers is shown in: **02-howto-ToyMC-TMVA.ipynb**, **03-howto-ToyMC-Sklearn.ipynb**.<br>
-To compare classifiers: **04-howto-ToyMC-Factory.ipynb**
+Notebooks in repository can be viewed (not executed) online at nbviewer:
+http://nbviewer.ipython.org/github/yandex/rep/tree/master/howto/
+
+There are basic introductory notebooks (about python, IPython) and more advanced ones (about the `REP` itself)
