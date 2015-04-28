@@ -6,8 +6,8 @@ To install REP it may take some time and courage since it depends on plenty of s
 2. make sure no application is using port 8080 (can be changed)
 
 ## Steps:
-1. checkout __scripts__ branch
-`git checkout scripts`
+1. Clone & checkout __scripts__ branch
+`git clone -b scripts --single-branch https://github.com/yandex/rep.git`
 2. Specify which directory (__$BASEDIR__) you'd like to use for running REP: 
 `cd docker && init.sh $BASEDIR`
 3. Run it: `cd $BASEDIR && ./run.sh --howto [PORT_NUM]`
