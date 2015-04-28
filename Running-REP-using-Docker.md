@@ -7,13 +7,19 @@ To install REP it may take some time and courage since it depends on plenty of s
 
 ## Steps:
 1. Clone & checkout __scripts__ branch
-`git clone -b scripts --single-branch https://github.com/yandex/rep.git`
+
+  `git clone -b scripts --single-branch https://github.com/yandex/rep.git`
 2. Specify which directory (__$BASEDIR__) you'd like to use for running REP: 
-`cd docker && init.sh $BASEDIR`
-3. Run it: `cd $BASEDIR && ./run.sh --howto [PORT_NUM]`
-Initial run may take some time until it downloads REP images. Omit `--howto` argument if you don't need to mount howtos.
-4. (Linux) open <http://localhost:8080> in your browser, you will see the dashboard with howto-s notebook.
-5. (Mac) you are running it on Mac (using boot2docker), instead of `localhost` use IP address provided by `boot2docker ip`
+
+  `cd docker && init.sh $BASEDIR`
+3. Run it: 
+
+  `cd $BASEDIR && ./run.sh --howto [PORT_NUM]`
+Initial run may take a while (it downloads REP image). Omit `--howto` argument if you don't need to mount howtos.
+
+4.1. (Linux) open <http://localhost:8080> in your browser, you will see the dashboard with howto-s notebook.
+
+4.2. (Mac) you are running it on Mac (using boot2docker), instead of `localhost` use IP address provided by `boot2docker ip`
 
 ## First steps
 To get started with the framework, look at the notebooks in /howto/
