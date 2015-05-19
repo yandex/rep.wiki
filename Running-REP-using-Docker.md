@@ -6,17 +6,20 @@ To install REP it may take some time and courage since it depends on plenty of s
 2. make sure no application is using port 8080 (can be changed)
 
 ## Steps:
-1. checkout __scripts__ branch from the repo
+1. checkout __scripts__ branch from the repo:
 
-  `git clone -b scripts --single-branch https://github.com/yandex/rep.git` (`--single-branch` can save some traffic & time for download but it is not necessary, say if you have git v1.7)
-
+  `git clone -b scripts --single-branch https://github.com/yandex/rep.git` <br>
+  **NB** `--single-branch` can save some traffic & time for download but it is not necessary, say, if you have git v1.7
 2. Specify directory (__$BASEDIR__) that you'd like to use for running REP (it will store all the logs and notebooks): 
 
-  `export BASEDIR=rep_rc`
-  `rep/docker/init.sh $BASEDIR`
+   ```
+   export BASEDIR=rep_rc
+   rep/docker/init.sh $BASEDIR
+   ```
 3. Run it: 
 
-  `cd $BASEDIR && ./run.sh --howto [PORT_NUM]`
+  `cd $BASEDIR && ./run.sh [--howto] [PORT_NUM]`
+
 Initial run may take a while (it downloads REP image). Omit `--howto` argument if you don't need to mount howtos.
 
 4.1. (Linux) open <http://localhost:8080> in your browser, you will see the dashboard with howto-s notebook.
