@@ -11,7 +11,7 @@ To install REP it may take some time and courage since it depends on plenty of s
   `git clone -b scripts --single-branch https://github.com/yandex/rep.git`
 2. Specify which directory (__$BASEDIR__) you'd like to use for running REP: 
 
-  `cd docker && init.sh $BASEDIR`
+  `cd rep/docker && init.sh $BASEDIR`
 3. Run it: 
 
   `cd $BASEDIR && ./run.sh --howto [PORT_NUM]`
