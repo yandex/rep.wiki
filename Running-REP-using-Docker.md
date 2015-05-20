@@ -38,6 +38,10 @@ There are basic introductory notebooks (about python, IPython) and more advanced
 
 If you want to make custom modules available to the ipython inside the container, put those modules as directories into `$BASEDIR/modules` or mention them in `$BASEDIR/modules/requirements.txt`. Run `$BASEDIR/install_modules.sh` right after starting the container.
 
+## Stopping container
+
+`$BASEDIR/stop.sh`
+
 ## Troubleshooting
 
 Diagnostics is saved in `$BASEDIR/log/notebook.log`
