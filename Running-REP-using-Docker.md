@@ -33,3 +33,7 @@ Notebooks in repository can be viewed (not executed) online at nbviewer:
 http://nbviewer.ipython.org/github/yandex/rep/tree/master/howto/
 
 There are basic introductory notebooks (about python, IPython) and more advanced ones (about the `REP` itself)
+
+## Troubleshooting
+
+Diagnostics is saved in `$BASEDIR/log/notebook.log`
