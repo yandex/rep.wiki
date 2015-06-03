@@ -6,7 +6,7 @@ Assuming you have clean Ubuntu 14.04:
 
 Matplotlib:
 
-    sudo apt-get install libpng-dev libjpeg8-dev libfreetype6-dev
+    sudo apt-get install libpng-dev libjpeg8-dev libfreetype6-dev libxft-dev
 
 Update pip:
 
