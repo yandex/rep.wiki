@@ -6,3 +6,4 @@ push them to branch gh-pages
 4. check requirements.txt if new libraries/dependencies should be added
 5. make a tag for `master` and for `docker`
 6. minimally check the docker container
+7. update version in Dockerfile (branch master)
