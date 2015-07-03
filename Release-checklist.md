@@ -7,3 +7,4 @@ push them to branch gh-pages
 5. make a tag for `master` and for `docker`
 6. minimally check the docker container
 7. update version in Dockerfile (branch master)
+8. add new libraries into README.md
