@@ -41,7 +41,9 @@ To use TMVA library:
 
 To use XGBoost library:
 
-1. clone https://github.com/tqchen/xgboost
-2. install it (make), add /wrapper folder to PYTHONPATH (i.e. by modifying easy-install.pth)
+1. clone https://github.com/dmlc/xgboost
+2. follow the instruction from https://github.com/dmlc/xgboost/tree/master/wrapper <br />
+(all needed is `python setup.py install`, not that `pip install .` is not working) 
+
 
 For more detailed instructions, see https://github.com/yandex/rep/raw/master/Dockerfile
