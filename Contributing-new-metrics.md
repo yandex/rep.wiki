@@ -64,7 +64,7 @@ print m(y, classifier.predict_proba(), sample_weight=sample_weight)
 ```
 
 When used inside report:
-```
+```python
 report.learning_curve(RocAuc())
 report.learning_curve(LogLoss())
 # passing name of column with query_ids, this columns will be saved during fitting 
