@@ -29,7 +29,7 @@ rep:
 
 Initial run may take a while (it downloads REP image).
 
-5.1. (Linux) open <http://localhost:8000> in your browser, you will see the IPython dashboard.
+5.1. (Linux) open <https://localhost:8000> in your browser, you will see the IPython dashboard (__NB__ mind HTTPS protocol!).
 
 5.2. (Mac) you are running it on Mac (using boot2docker), instead of `localhost` use IP address provided by `boot2docker ip`
 
