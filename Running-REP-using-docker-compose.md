@@ -23,7 +23,6 @@ To install REP it may take some time and courage since it depends on plenty of s
 rep:
   image: anaderi/rep:latest
 ```
-
 4. Run it:
 
   `cd $BASEDIR && ./run.sh`
