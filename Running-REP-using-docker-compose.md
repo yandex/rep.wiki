@@ -17,15 +17,22 @@ To install REP it may take some time and courage since it depends on plenty of s
    export BASEDIR=~/instance01
    rep/docker-compose/init.sh $BASEDIR
    ```
-3. Run it: 
+
+3. Update configuration file: `docker-compose.yml` might need changing hostname (CERTHOSTNAME) and name of the image you want to use:
+```
+rep:
+  image: anaderi/rep:latest
+```
+
+4. Run it:
 
   `cd $BASEDIR && ./run.sh`
 
 Initial run may take a while (it downloads REP image).
 
-4.1. (Linux) open <http://localhost:8000> in your browser, you will see the IPython dashboard.
+5.1. (Linux) open <http://localhost:8000> in your browser, you will see the IPython dashboard.
 
-4.2. (Mac) you are running it on Mac (using boot2docker), instead of `localhost` use IP address provided by `boot2docker ip`
+5.2. (Mac) you are running it on Mac (using boot2docker), instead of `localhost` use IP address provided by `boot2docker ip`
 
 ## First steps
 To get started with the framework, look at the notebooks in /howto/
