@@ -51,4 +51,4 @@ If you want to make custom modules available to the IPython inside the container
 
 ## Troubleshooting
 
-Diagnostics is saved in `$BASEDIR/log/notebook.log`
+Logs of starting container can be checked by `docker-compose logs` command, or IPython log is in `$BASEDIR/log/notebook.log`
