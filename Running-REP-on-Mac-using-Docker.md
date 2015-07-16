@@ -8,6 +8,7 @@ To install REP it may take some time and courage since it depends on plenty of s
   ```
 brew install docker
 brew install boot2docker
+boot2docker init
 boot2docker start
 $(boot2docker shellinit)
   ```
