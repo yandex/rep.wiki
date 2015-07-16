@@ -6,6 +6,7 @@ To install REP it may take some time and courage since it depends on plenty of s
 2. install [Docker-compose](http://docs.docker.com/compose/install/)
 3. make sure no application is using port 8000 (can be changed)
 
+
 ## Steps:
 1. checkout __scripts__ branch from the repo:
 
@@ -52,3 +53,18 @@ If you want to make custom modules available to the IPython inside the container
 ## Troubleshooting
 
 Logs of starting container can be checked by `docker-compose logs` command, or IPython log is in `$BASEDIR/log/notebook.log`
+
+Q: on MacOS X as I run `run.sh` I get errors like here https://github.com/docker/compose/issues/1694. 
+
+A: to solve it:
+```
+# http://stackoverflow.com/questions/3987683/homebrew-install-specific-version-of-formula
+# brew log 
+# brew link --overwrite docker boot2docker
+# brew unlink fig
+cd /usr/local
+git checkout 2e706af3ef6c8345c4dc02e4a7098cb141fcdafd Library/Formula/fig.rb
+brew install fig
+git checkout -- Library/Formula/fig.rb
+cd
+```
