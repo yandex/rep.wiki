@@ -44,4 +44,4 @@ If you want to make custom modules available to the ipython inside the container
 
 ## Troubleshooting
 
-Diagnostics is saved in `$BASEDIR/log/notebook.log`
+Diagnostics is saved in `$BASEDIR/log/notebook.log` 
