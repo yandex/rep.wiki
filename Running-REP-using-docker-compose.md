@@ -2,9 +2,13 @@ To install REP it may take some time and courage since it depends on plenty of s
 
 ## Prerequisites:
 
-1. install [Docker](http://docs.docker.com/installation/), make sure it is running
+1. install [Docker](http://docs.docker.com/installation/)
 2. install [Docker-compose](http://docs.docker.com/compose/install/)
 3. make sure no application is using port 8000 (can be changed)
+
+4. boot2docker upgrade
+5. boot2docker start
+6. copy ...
 
 
 ## Steps:
