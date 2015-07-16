@@ -7,5 +7,5 @@ instrucations at [installing manually](https://github.com/yandex/rep/wiki/Instal
 ### Running using docker
 We provide the docker container with `REP` and all it's dependencies 
 * [running using docker](https://github.com/yandex/rep/wiki/Running-REP-using-Docker/)
-* [running using docker-compose](https://github.com/yandex/rep/wiki/Running-REP-using-docker-compose/)
+* [running using docker-compose](https://github.com/yandex/rep/wiki/Running-REP-using-docker-compose/) (this one is perspective, but unstable)
 
