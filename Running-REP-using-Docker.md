@@ -20,7 +20,7 @@ To install REP it may take some time and courage since it depends on plenty of s
 
   `cd $BASEDIR && ./run.sh [--howto] [PORT_NUM]`
 
-Initial run may take a while (it downloads REP image). Specify `--howto` argument if you want to mount REP howtos, PORT_NUM - is port number you will use in the next step to connect to the ipython inside running docker container (default in 8080).
+Initial run may take a while (it downloads REP image). Specify `--howto` argument if you want to mount REP howtos, PORT_NUM - is port number you will use in the next step to connect to the ipython inside running docker container (default is 8080).
 
 4.1. (Linux) open <http://localhost:8080> in your browser, you will see the dashboard with howto-s notebook.
 
