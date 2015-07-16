@@ -4,12 +4,13 @@ To install REP it may take some time and courage since it depends on plenty of s
 
 0. Install [VirtualBox](https://www.virtualbox.org)
 1. install [Docker](http://docs.docker.com/installation/), make sure it is running
-```
+
+  ```
 brew install docker
 brew install boot2docker
 boot2docker start
 $(boot2docker shellinit)
-```
+  ```
 2. make sure no application is using port 8080 (default port can be changed)
 
 ## Steps:
@@ -19,15 +20,15 @@ $(boot2docker shellinit)
   **NB** `--single-branch` can save some traffic & time for download but it is not necessary, say, if you have git v1.7
 2. Specify directory (__$INSTANCEDIR__) that you'd like to use for running instance of REP (it will contain all the logs and notebooks): 
 
-   ```
+  ```
    export INSTANCEDIR=~/instance01
    rep/docker/init.sh $INSTANCEDIR
-   ```
+  ```
 3. Run it: 
 
   `cd $INSTANCEDIR && ./run.sh [PORT_NUM]`
 
-Initial run may take a while (it downloads REP image). Specify PORT_NUM to change listening port (default is 8080).
+  Initial run may take a while (it downloads REP image). Specify PORT_NUM to change listening port (default is 8080).
 
 4. `open http://$(boot2docker ip):8080`
 
