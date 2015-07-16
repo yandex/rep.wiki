@@ -2,6 +2,7 @@ To install REP it may take some time and courage since it depends on plenty of s
 
 ## Prerequisites:
 
+0. Install [VirtualBox](https://www.virtualbox.org)
 1. install [Docker](http://docs.docker.com/installation/), make sure it is running
 ```
 brew install docker
