@@ -4,6 +4,7 @@ To install REP it may take some time and courage since it depends on plenty of s
 
 1. install [Docker](http://docs.docker.com/installation/), make sure it is running
 ```
+brew install docker
 brew install boot2docker
 boot2docker start
 $(boot2docker shellinit)
