@@ -10,15 +10,18 @@ To install REP it may take some time and courage since it depends on plenty of s
 
   `git clone -b scripts --single-branch https://github.com/yandex/rep.git` <br>
   **NB** `--single-branch` can save some traffic & time for download but it is not necessary, say, if you have git v1.7
-2. Specify directory (__$BASEDIR__) that you'd like to use for running REP (it will store all the logs and notebooks): 
+2. Specify directory (__$REPDIR__) that you'd like to use for running REP (it will store all the logs and notebooks): 
 
    ```
-   export BASEDIR=rep_rc
-   rep/docker/init.sh $BASEDIR
+   export REPDIR=~/rep_container
+   rep/docker/init.sh $REPDIR
    ```
 3. Run it: 
 
-  `cd $BASEDIR && ./run.sh [--howto] [PORT_NUM]`
+  ```
+  cd $REPDIR
+  ./run.sh [--howto] [PORT_NUM]
+  ```
 
 Initial run may take a while (it downloads REP image). Specify `--howto` argument if you want to mount REP howtos, PORT_NUM - is port number you will use in the next step to connect to the ipython inside running docker container (default is 8080).
 
@@ -36,12 +39,12 @@ There are basic introductory notebooks (about python, IPython) and more advanced
 
 ## Custom modules
 
-If you want to make custom modules available to the ipython inside the container, put those modules as directories into `$BASEDIR/modules` or mention them in `$BASEDIR/modules/requirements.txt`. Run `$BASEDIR/install_modules.sh` right after starting the container.
+If you want to make custom modules available to the ipython inside the container, put those modules as directories into `$REPDIR/modules` or mention them in `$REPDIR/modules/requirements.txt`. Run `$REPDIR/install_modules.sh` right after starting the container.
 
 ## Stopping container
 
-`$BASEDIR/stop.sh`
+`$REPDIR/stop.sh`
 
 ## Troubleshooting
 
-Diagnostics is saved in `$BASEDIR/log/notebook.log` 
+Diagnostics is saved in `$REPDIR/log/notebook.log` 
