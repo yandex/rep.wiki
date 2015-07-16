@@ -68,3 +68,12 @@ brew install fig
 git checkout -- Library/Formula/fig.rb
 cd
 ```
+
+Q: as I `run.sh` I get
+```
+Get http:///var/run/docker.sock/v1.19/containers/json?all=1: dial unix /var/run/docker.sock: no such file or directory. Are you trying to connect to a TLS-enabled daemon without TLS?
+Post http:///var/run/docker.sock/v1.19/containers/create: dial unix /var/run/docker.sock: no such file or directory. Are you trying to connect to a TLS-enabled daemon without TLS?
+Error starting docker
+```
+
+A: make sure you have `docker`-server accessible by `docker` command. 
