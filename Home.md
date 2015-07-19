@@ -10,3 +10,9 @@ We provide the [docker image](https://registry.hub.docker.com/u/anaderi/rep/) wi
 * [install with Docker on Linux](https://github.com/yandex/rep/wiki/Install-REP-with-Docker-(Linux))
 * [install with docker-compose on Linux](https://github.com/yandex/rep/wiki/Install-REP-with-docker-compose-(Linux))
 
+### First steps
+Follow (how-tos)[https://github.com/yandex/rep/wiki/Quick-Start] to get started
+
+### For developers
+ * https://github.com/yandex/rep/wiki/Contributing-new-estimator
+ * https://github.com/yandex/rep/wiki/Contributing-new-metrics
