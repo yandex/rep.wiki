@@ -19,15 +19,15 @@ $(boot2docker shellinit)
 
   `git clone -b scripts --single-branch https://github.com/yandex/rep.git` <br>
   **NB** `--single-branch` can save some traffic & time for download but it is not necessary, say, if you have git v1.7
-2. Specify directory (__$INSTANCEDIR__) that you'd like to use for running instance of REP (it will contain all the logs and notebooks): 
+2. Specify directory (__$REPDIR__) that you'd like to use for running instance of REP (it will contain all the logs and notebooks): 
 
   ```
-   export INSTANCEDIR=~/instance01
-   rep/docker/init.sh $INSTANCEDIR
+   export REPDIR=~/instance01
+   rep/docker/init.sh $REPDIR
   ```
 3. Run it: 
 
-  `cd $INSTANCEDIR && ./run.sh [PORT_NUM]`
+  `cd $REPDIR && ./run.sh [PORT_NUM]`
 
   Initial run may take a while (it downloads REP image). Specify PORT_NUM to change listening port (default is 8080).
 
@@ -35,16 +35,16 @@ $(boot2docker shellinit)
 
 ## Custom modules
 
-If you want to make custom modules available to the ipython inside the container, put those modules as directories into `$INSTANCEDIR/modules` or mention them in `$INSTANCEDIR/modules/requirements.txt`. Run `$INSTANCEDIR/install_modules.sh` right after starting the container.
+If you want to make custom modules available to the ipython inside the container, put those modules as directories into `$REPDIR/modules` or mention them in `$REPDIR/modules/requirements.txt`. Run `$REPDIR/install_modules.sh` right after starting the container.
 
 ## Stopping container
 
-`$INSTANCEDIR/stop.sh`
+`$REPDIR/stop.sh`
 
 ## Removing container
 
-`$INSTANCEDIR/remove.sh`
+`$REPDIR/remove.sh`
 
 ## Troubleshooting
 
-Diagnostics is saved in `$INSTANCEDIR/log/notebook.log` 
+Diagnostics is saved in `$REPDIR/log/notebook.log` 
