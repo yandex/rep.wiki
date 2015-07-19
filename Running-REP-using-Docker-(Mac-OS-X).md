@@ -49,6 +49,10 @@ If you want to make custom modules available to the ipython inside the container
 
 `$INSTANCEDIR/stop.sh`
 
+## Removing container
+
+`$INSTANCEDIR/remove.sh`
+
 ## Troubleshooting
 
 Diagnostics is saved in `$INSTANCEDIR/log/notebook.log` 
