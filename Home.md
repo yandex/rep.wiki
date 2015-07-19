@@ -1,11 +1,12 @@
-Welcome to the REP wiki!
+REP wiki!
 
 ### Installation
-If you want to install `REP` on your machine, follow 
-instructions at [installing manually](https://github.com/yandex/rep/wiki/Installing-manually) and [running manually](https://github.com/yandex/rep/wiki/Running-manually)
+If you want to install `REP` on your machine as module, follow 
+[manual installation instructions](https://github.com/yandex/rep/wiki/Installing-manually) and then [manual start instructions](https://github.com/yandex/rep/wiki/Running-manually)
 
-### Running using docker
-We provide the docker container with `REP` and all it's dependencies 
-* [running using docker](https://github.com/yandex/rep/wiki/Running-REP-using-Docker/)
-* [running using docker-compose](https://github.com/yandex/rep/wiki/Running-REP-using-docker-compose/) (this one is perspective, but unstable)
+### Running using Docker
+We provide the [docker image](https://registry.hub.docker.com/u/anaderi/rep/) with `REP` and all it's dependencies 
+* [install with Docker on Mac](https://github.com/yandex/rep/wiki/Instal-REP-with-Docker-(Mac-OS-X))
+* [install with Docker on Linux](https://github.com/yandex/rep/wiki/Install-REP-with-Docker-(Linux))
+* [install with docker-compose on Linux](https://github.com/yandex/rep/wiki/Install-REP-with-docker-compose-(Linux))
 
