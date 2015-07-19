@@ -27,17 +27,11 @@ To install REP it may take some time and courage since it depends on plenty of s
 
 4. open <http://localhost:8080> in your browser (or use server_IP instead of localhost), you will see IPython dashboard `howto` directory.
 
+See [container maintenance](https://github.com/yandex/rep/wiki/Docker-container-maintenance) for further details on managing container.
+
 ## Custom modules
 
 If you want to make custom modules available inside the container, put those modules as directories into `$REPDIR/modules` or list them in `$REPDIR/modules/requirements.txt`. Run `$REPDIR/install_modules.sh`.
-
-## Stopping container
-
-`$REPDIR/stop.sh`
-
-## Removing container
-
-`$REPDIR/remove.sh`
 
 ## Troubleshooting
 
