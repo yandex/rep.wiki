@@ -13,4 +13,4 @@ Follow [how-tos](https://github.com/yandex/rep/wiki/Quick-Start) to get started.
 
 ### For developers
  * [add new estimator](https://github.com/yandex/rep/wiki/Contributing-new-estimator)
- * [add new metrics](https://github.com/yandex/rep/wiki/Contributing-new-metrics)
+ * [add new metric](https://github.com/yandex/rep/wiki/Contributing-new-metrics)
