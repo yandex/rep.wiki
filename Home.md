@@ -2,7 +2,7 @@ Welcome to the REP wiki!
 
 ### Installation
 If you want to install `REP` on your machine, follow 
-instructions at [installing manually](https://github.com/yandex/rep/wiki/Installing-manually) and [running manually](https://github.com/yandex/rep/wiki/Installing-manually)
+instructions at [installing manually](https://github.com/yandex/rep/wiki/Installing-manually) and [running manually](https://github.com/yandex/rep/wiki/Running-manually)
 
 ### Running using docker
 We provide the docker container with `REP` and all it's dependencies 
