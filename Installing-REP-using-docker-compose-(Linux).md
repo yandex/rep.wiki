@@ -4,7 +4,7 @@ To install REP it may take some time and courage since it depends on plenty of s
 
 1. install [Docker](http://docs.docker.com/installation/)
 2. install [Docker-compose](http://docs.docker.com/compose/install/)
-3. make sure no application is using port 8000 (port can be changed)
+3. make sure no application is using port 8080 (port can be changed)
 
 ## Steps:
 1. checkout __scripts__ branch from the repo:
@@ -29,7 +29,7 @@ rep:
 
 Initial run may take a while (it downloads REP image).
 
-5. open <https://localhost:8000> in your browser, you will see the IPython dashboard (__NB__ mind HTTPS protocol!).
+5. open <https://localhost:8080> in your browser, you will see the IPython dashboard (__NB__ mind HTTPS protocol!).
 
 ## Custom modules
 
