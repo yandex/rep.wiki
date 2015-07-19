@@ -33,14 +33,6 @@ $(boot2docker shellinit)
 
 4. `open http://$(boot2docker ip):8080`
 
-## First steps
-To get started with the framework, look at the notebooks in /howto/
-
-Notebooks in repository can be viewed (not executed) online at nbviewer:
-http://nbviewer.ipython.org/github/yandex/rep/tree/master/howto/
-
-There are basic introductory notebooks (about python, IPython) and more advanced ones (about the `REP` itself)
-
 ## Custom modules
 
 If you want to make custom modules available to the ipython inside the container, put those modules as directories into `$INSTANCEDIR/modules` or mention them in `$INSTANCEDIR/modules/requirements.txt`. Run `$INSTANCEDIR/install_modules.sh` right after starting the container.
