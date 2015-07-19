@@ -1,5 +1,3 @@
-REP wiki!
-
 ### Installation
 There are several ways to install REP on your machine:
  * If you want to install `REP` on your machine as module, follow 
