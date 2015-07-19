@@ -37,14 +37,6 @@ $(boot2docker shellinit)
 
 If you want to make custom modules available to the ipython inside the container, put those modules as directories into `$REPDIR/modules` or mention them in `$REPDIR/modules/requirements.txt`. Run `$REPDIR/install_modules.sh` right after starting the container.
 
-## Stopping container
-
-`$REPDIR/stop.sh`
-
-## Removing container
-
-`$REPDIR/remove.sh`
-
 ## Troubleshooting
 
 Diagnostics is saved in `$REPDIR/log/notebook.log` 
