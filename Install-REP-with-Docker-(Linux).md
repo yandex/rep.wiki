@@ -29,10 +29,6 @@ To install REP it may take some time and courage since it depends on plenty of s
 
 See [container maintenance](https://github.com/yandex/rep/wiki/Docker-container-maintenance) for further details on managing container.
 
-## Custom modules
-
-If you want to make custom modules available inside the container, put those modules as directories into `$REPDIR/modules` or list them in `$REPDIR/modules/requirements.txt`. Run `$REPDIR/install_modules.sh`.
-
 ## Troubleshooting
 
 Diagnostics is saved in `$REPDIR/log/notebook.log`
