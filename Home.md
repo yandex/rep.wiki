@@ -9,7 +9,7 @@ We provide the [docker image](https://registry.hub.docker.com/u/anaderi/rep/) wi
 * [install with docker-compose on Linux](https://github.com/yandex/rep/wiki/Install-REP-with-docker-compose-(Linux))
 
 ### First steps
-Follow [how-tos](https://github.com/yandex/rep/wiki/Quick-Start) to get started.
+Follow [how-tos](http://nbviewer.ipython.org/github/yandex/rep/tree/master/howto/) to get started.
 
 ### For developers
  * [add new estimator](https://github.com/yandex/rep/wiki/Contributing-new-estimator)
