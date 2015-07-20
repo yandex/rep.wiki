@@ -19,15 +19,15 @@ To install REP it may take some time and courage since it depends on plenty of s
    ```
 
 3. Update configuration file: `docker-compose.yml` might need changing hostname (CERTHOSTNAME) and name of the image you want to use:
-```
-rep:
-  image: anaderi/rep:latest
-```
+  ```
+  rep:
+    image: anaderi/rep:latest
+  ```
 4. Run it:
 
   `cd $REPDIR && ./run.sh`
 
-Initial run may take a while (it downloads REP image).
+  Initial run may take a while (it downloads REP image).
 
 5. open <https://localhost:8080> in your browser, you will see the IPython dashboard (__NB__ mind HTTPS protocol!).
 
