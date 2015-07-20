@@ -1,4 +1,4 @@
-NB for **Mac** users: before running the following commands, make sure you have VM with Docker running and environment variables are set correctly by those commands: `boot2docker start && $(boot2docker shellinit)`
+NB for **Mac** users: before running the following commands, make sure you have VM with Docker running and DOCKER_* environment variables are set correctly by those commands: `boot2docker start && $(boot2docker shellinit)`
 
 ## Add custom modules
 
