@@ -33,9 +33,7 @@ $(boot2docker shellinit)
 
 4. `open http://$(boot2docker ip):8080`
 
-## Custom modules
-
-If you want to make custom modules available to the ipython inside the container, put those modules as directories into `$REPDIR/modules` or mention them in `$REPDIR/modules/requirements.txt`. Run `$REPDIR/install_modules.sh` right after starting the container.
+See [container maintenance](https://github.com/yandex/rep/wiki/Docker-container-maintenance) for further details on managing container.
 
 ## Troubleshooting
 
