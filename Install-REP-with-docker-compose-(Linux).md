@@ -25,7 +25,7 @@ To install REP it may take some time and courage since it depends on plenty of s
   ```
 4. Run it:
 
-  `cd $REPDIR && ./run.sh`
+  `sudo $REPDIR/run.sh`
 
   Initial run may take a while (it downloads REP image).
 
