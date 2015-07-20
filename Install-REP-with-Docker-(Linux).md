@@ -20,7 +20,7 @@ To install REP it may take some time and courage since it depends on plenty of s
 3. Run it: 
 
   ```
-  $REPDIR/run.sh [PORT_NUM]
+  sudo $REPDIR/run.sh [PORT_NUM]
   ```
 
   Initial run may take a while (it downloads REP image). Specify PORT_NUM if you want to change default port number (8080) to connect to the IPython inside docker container.
