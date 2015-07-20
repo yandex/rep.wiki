@@ -31,9 +31,7 @@ Initial run may take a while (it downloads REP image).
 
 5. open <https://localhost:8080> in your browser, you will see the IPython dashboard (__NB__ mind HTTPS protocol!).
 
-## Custom modules
-
-If you want to make custom modules available to the IPython inside the container, put those modules as directories into `$REPDIR/modules` or mention them in `$REPDIR/modules/requirements.txt` and run `$REPDIR/install_modules.sh`
+See [container maintenance](https://github.com/yandex/rep/wiki/Docker-container-maintenance) for further details on managing container.
 
 ## Troubleshooting
 
