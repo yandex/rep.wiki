@@ -25,12 +25,12 @@ Install Python dependencies:
 
 ## Additional stuff
 
-### To use uBoost and other uniforming classifiers:
+### uBoost and other uniforming classifiers:
 
 1. clone https://github.com/anaderi/lhcb_trigger_ml
 2. install it (pip install -e .)
 
-### To use TMVA library:
+### TMVA library:
 
 1. install ROOT 5.XX.XX https://root.cern.ch/drupal/content/installing-root-source
 2. add to bashrc
@@ -41,7 +41,7 @@ Install Python dependencies:
  
    pip install root_numpy==4.1.2 rootpy==0.7.1
 
-### To use XGBoost library:
+### XGBoost library:
 
 1. clone https://github.com/dmlc/xgboost
 2. follow the instruction from https://github.com/dmlc/xgboost/tree/master/wrapper <br />
