@@ -2,7 +2,7 @@
 
 Assuming you have clean Ubuntu 14.04:
 
-    sudo apt-get install python-dev libblas-dev libatlas-dev liblapack-dev gfortran g++
+    sudo apt-get install python-dev libblas-dev libatlas-dev liblapack-dev gfortran g++ python-setuptools
 
 Matplotlib:
 
@@ -10,6 +10,7 @@ Matplotlib:
 
 Update pip:
 
+    which pip || sudo easy_install pip
     sudo pip install --upgrade pip
 
 Install Python dependencies:
@@ -18,17 +19,18 @@ Install Python dependencies:
 
 ## REP Installation
 
-After cloning and (optionally) setting up virtual environment run:
-
     export LC_ALL=C
-    pip install .
+    git clone git@github.com:yandex/rep.git
+    pip install rep
 
-To use uBoost and other uniforming classifiers:
+## Additional stuff
+
+### To use uBoost and other uniforming classifiers:
 
 1. clone https://github.com/anaderi/lhcb_trigger_ml
 2. install it (pip install -e .)
 
-To use TMVA library:
+### To use TMVA library:
 
 1. install ROOT 5.XX.XX https://root.cern.ch/drupal/content/installing-root-source
 2. add to bashrc
@@ -39,7 +41,7 @@ To use TMVA library:
  
    pip install root_numpy==4.1.2 rootpy==0.7.1
 
-To use XGBoost library:
+### To use XGBoost library:
 
 1. clone https://github.com/dmlc/xgboost
 2. follow the instruction from https://github.com/dmlc/xgboost/tree/master/wrapper <br />
