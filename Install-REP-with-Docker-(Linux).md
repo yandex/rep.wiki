@@ -11,10 +11,10 @@ To install REP it may take some time and courage since it depends on plenty of s
 
   `git clone -b scripts --single-branch https://github.com/yandex/rep.git` <br>
   **NB** `--single-branch` can save some traffic & time for download but it is not necessary, say, if you have git v1.7
-2. Specify directory (__$REPDIR__) that you'd like to use for running REP (it will store all the logs and notebooks): 
+2. Specify directory (__$REPDIR__) that you'd like to use for running REP (it will contain scripts, logs and your notebooks (or links to it): 
 
    ```
-   export REPDIR=~/rep_container
+   export REPDIR=~/instance_rep
    rep/docker/init.sh $REPDIR
    ```
 3. Run it: 
@@ -24,6 +24,7 @@ To install REP it may take some time and courage since it depends on plenty of s
   ```
 
   Initial run may take a while (it downloads REP image). Specify PORT_NUM if you want to change default port number (8080) to connect to the IPython inside docker container.
+  **NB**: if you don't like using `sudo`, just add yourself to `docker` (or `dockerroot` - depending on your Linux distribution) group (e.g. ```usermod -G docker `whoami` ```)
 
 4. open <http://localhost:8080> in your browser (or use server_IP instead of localhost), you will see IPython dashboard `howto` directory.
 
