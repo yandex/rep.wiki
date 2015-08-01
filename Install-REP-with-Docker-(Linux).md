@@ -12,13 +12,13 @@ To install REP it may take some time and courage since it depends on plenty of s
   `git clone -b scripts --single-branch https://github.com/yandex/rep.git` <br>
 
   **NB** `--single-branch` can save some traffic & time for download but it is not necessary, say, if you have git v1.7
-2. Specify directory (__$REPDIR__) that you'd like to use for running REP (it will contain scripts, logs and your notebooks (or links to it): 
+2. Specify your [REP instance directory](https://github.com/yandex/rep/wiki/REPDIR) (__$REPDIR__) that you'd like to use for running REP (it will contain scripts, logs and your notebooks (or links to it): 
 
    ```
    export REPDIR=~/instance_rep
    rep/docker/init.sh $REPDIR
    ```
-3. Run it: 
+3. Run the container: 
 
   ```
   sudo $REPDIR/run.sh [PORT_NUM]
