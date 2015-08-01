@@ -10,6 +10,7 @@ To install REP it may take some time and courage since it depends on plenty of s
 1. checkout __scripts__ branch from the repo:
 
   `git clone -b scripts --single-branch https://github.com/yandex/rep.git` <br>
+
   **NB** `--single-branch` can save some traffic & time for download but it is not necessary, say, if you have git v1.7
 2. Specify directory (__$REPDIR__) that you'd like to use for running REP (it will contain scripts, logs and your notebooks (or links to it): 
 
