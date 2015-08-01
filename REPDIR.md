@@ -15,3 +15,7 @@
 * `notebooks` -- either directory or link to directory with your notebooks, mounted to `/notebooks` within container
 * `modules` -- modules or `requirements.txt` that can be installed, mounted to `/python_modules` within container
 * `ipykee` -- repository for keeping tracks of your project, mounted to `/ipykee` within container
+
+### Other
+
+if you use `docker-compose`, then you will also have `docker-compose.yml` in the REPDIR, that contains configuration of containers you are running with `run.sh`
