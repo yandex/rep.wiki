@@ -1,3 +1,11 @@
+## If you're scikit-learn user:
+
+```
+pip install rep
+```
+is simplest way to start, though you will need to do some actions from below later, 
+when you try to use other ML libraries.
+
 ## Prerequisites
 
 Assuming you have clean Ubuntu 14.04:
