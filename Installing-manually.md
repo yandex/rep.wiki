@@ -1,5 +1,6 @@
 ## If you're scikit-learn user:
 
+type in bash
 ```
 pip install rep
 ```
