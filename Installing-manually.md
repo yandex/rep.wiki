@@ -2,7 +2,7 @@
 
 type in bash
 ```
-pip install rep
+pip install rep --no-dependencies
 ```
 is simplest way to start, though you will need to do some actions from below later, 
 when you try to use other ML libraries.
