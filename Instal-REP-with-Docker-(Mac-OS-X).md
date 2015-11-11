@@ -2,39 +2,28 @@ To install REP it may take some time and courage since it depends on plenty of s
 
 ## Prerequisites:
 
-0. Install [VirtualBox](https://www.virtualbox.org)
-1. install [Docker](http://docs.docker.com/installation/), make sure it is running
+Install [docker toolbox](https://www.docker.com/docker-toolbox)
 
-  ```
-brew install docker
-brew install boot2docker
-boot2docker init
-boot2docker start
-$(boot2docker shellinit)
-  ```
-2. make sure no application is using port 8080 (default port can be changed)
+## Steps (Kitematic):
 
-## Steps:
-1. checkout __scripts__ branch from the repo:
+1. Run [Kitematic](https://www.docker.com/docker-kitematic), which is part of docker toolbox
+2. Press ‘+New’ button
+3. find ‘yandex/rep’ image in the list
+4. press ‘Create’ button
+5. as soon as it downloads and starts you can open Jupyter interface by clicking on ‘Settings -> Ports’ and going to IP:Port mentioned there. 
 
-  `git clone -b scripts --single-branch https://github.com/yandex/rep.git` <br>
-  **NB** `--single-branch` can save some traffic & time for download but it is not necessary, say, if you have git v1.7
-2. Specify your [REP instance directory](https://github.com/yandex/rep/wiki/REPDIR) (__$REPDIR__) that you'd like to use for running REP (it will contain scripts, logs and your notebooks (or links to it): 
 
-  ```
-   export REPDIR=~/instance01
-   rep/docker/init.sh $REPDIR
-  ```
-3. Run it: 
+## Console-based alternative
 
-  `cd $REPDIR && ./run.sh [PORT_NUM]`
+if you would like as soon as you have installed docker toolbox, you can start it from console:
 
-  Initial run may take a while (it downloads REP image). Specify PORT_NUM to change listening port (default is 8080).
-
-4. `open http://$(boot2docker ip):8080`
-
-See [container maintenance](https://github.com/yandex/rep/wiki/Docker-container-maintenance) for further details on managing container.
+    docker-machine start default # starting VM
+    docker pull yandex/rep:latest
+    git pull https://github.com/yandex/rep.git
+    cd rep
+    make run # for REP interactive start or
+    make run-daemon # to run REP in the background
 
 ## Troubleshooting
 
-Diagnostics is saved in `$REPDIR/log/notebook.log` 
+Diagnostics is saved in `jupyter.log` in the root folder shown by Jupyter or you can look it by `make logs` command
