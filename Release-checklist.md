@@ -1,5 +1,6 @@
 1. nosetests tests
 2. update versions: `__version__` in `__init__.py`
+3. update version.rep for docker versions
 3. update version in Dockerfile (branch master)
 4. add new libraries into README.md
 5. check requirements.txt if new libraries/dependencies should be added
