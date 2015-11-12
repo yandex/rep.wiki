@@ -48,13 +48,20 @@ source PATH_TO_ROOT/libexec/thisroot.sh
 ```
 3) Install additional libraries to work with ROOT
 ```
-pip install root_numpy==4.1.2 rootpy==0.7.1
+pip install root_numpy==4.3.0
 ```
 ### XGBoost library:
 
-1. clone https://github.com/dmlc/xgboost, compile it with `make`
-2. follow the instruction from https://github.com/dmlc/xgboost/tree/master/wrapper <br />
-(all needed is `python setup.py install`, note that `pip install .` is not working) 
+```
+git clone https://github.com/dmlc/xgboost.git
+cd xgboost
+# taking particular xgboost commit, which is working
+git checkout 8e4dc4336849c24ae48636ae60f5faddbb789038
+./build.sh
+cd python-package
+python setup.py install
+cd ..
+rm -rf xgboost
+```
 
-
-For more detailed instructions, see https://github.com/yandex/rep/raw/master/Dockerfile
+For more detailed instructions (they will work on Linux) with conda env, see https://github.com/yandex/rep/blob/master/ci/install-repbase-env.sh#L60
