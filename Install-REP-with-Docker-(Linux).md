@@ -16,6 +16,12 @@ open <http://localhost:8888> in your browser (or use server_IP instead of localh
 
   **NB**: if you don't like using `sudo`, just add yourself to `docker` (or `dockerroot` - depending on your Linux distribution) group (e.g. ```usermod -G docker `whoami` ```)
    
+## A bit of tuning (waiting for [PR #51](https://github.com/yandex/rep/pull/51) acceptance)
+
+If you’d like to use your local folder with notebooks with REP, you can specify it by passing path to it to `NOTEBOOKS` variable of `make`, e.g.
+
+    make -e NOTEBOOKS=~/notebooks run
+
 
 ## Troubleshooting
 
