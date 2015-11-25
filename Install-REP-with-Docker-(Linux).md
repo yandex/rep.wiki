@@ -8,7 +8,7 @@ To install REP it may take some time and courage since it depends on plenty of s
 
 ## Steps:
 
-    git checkout https://github.com/yandex/rep.git
+    git clone https://github.com/yandex/rep.git
     cd rep
     [sudo] make run
     
