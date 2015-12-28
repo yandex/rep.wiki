@@ -1,0 +1,1 @@
+The easiest way is to use Docker. Install https://www.docker.com/docker-toolbox then follow the instructions on https://docs.docker.com/kitematic/userguide/ to run an yandex/rep container.
