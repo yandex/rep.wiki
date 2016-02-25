@@ -4,7 +4,7 @@ type in bash
 ```
 pip install rep --no-dependencies
 ```
-is simplest way to start, though you will need to do some actions from below later, 
+is the simplest way to start, though you will need to do some actions from below later, 
 when you try to use other ML libraries.
 
 ## Prerequisites
@@ -48,20 +48,12 @@ source PATH_TO_ROOT/libexec/thisroot.sh
 ```
 3) Install additional libraries to work with ROOT
 ```
-pip install root_numpy==4.3.0
+pip install root_numpy
 ```
+
 ### XGBoost library:
-
 ```
-git clone https://github.com/dmlc/xgboost.git
-cd xgboost
-# taking particular xgboost commit, which is working
-git checkout 8e4dc4336849c24ae48636ae60f5faddbb789038
-./build.sh
-cd python-package
-python setup.py install
-cd ..
-rm -rf xgboost
+pip install xgboost==0.4a30
 ```
 
-For more detailed instructions (they will work on Linux) with conda env, see https://github.com/yandex/rep/blob/master/ci/install-repbase-env.sh#L60
+For more detailed instructions (they will work on Linux) with conda environment, see https://github.com/yandex/rep/blob/master/ci/install-repbase-env.sh#L60
