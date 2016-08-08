@@ -4,4 +4,4 @@ Upon successful [installation](https://github.com/yandex/rep/wiki/Installing-man
     cd notebook
     ipython notebook --ip="*"
 
-Go to [http://localhost:8888](http://localhost:8888) (in case of running on a localhost) or specify your server IP address.
+Go to [http://localhost:8888](http://localhost:8888) (in case of running on a localhost) or your server (http://your-server.com:8888)
