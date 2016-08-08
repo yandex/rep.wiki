@@ -56,4 +56,4 @@ pip install root_numpy
 pip install xgboost==0.4a30
 ```
 
-For more detailed instructions (they will work on Linux) with conda environment, see https://github.com/yandex/rep/blob/master/ci/install-repbase-env.sh#L60
+For more detailed instructions (they will work on Linux) with conda environment, see https://github.com/yandex/rep/blob/master/ci/install_rep_environment.sh
