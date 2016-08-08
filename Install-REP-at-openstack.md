@@ -20,18 +20,6 @@
   * Notebooks by default would be stored at ~/rep/notebooks folder. if you want to override it, just define `NOTEBOOKS` environment variable or pass it as `-e NOTEBOOKS=/my/notebooks/folder` argument of `make`
 
 
-## Maintenance
-
-here are few commands you can use to manage REP container:
-
- * `make run` -- run container interactively
- * `make run-daemon` -- run container in background
- * `make stop` -- stop running container
- * `make restart` -- restart container after it has been stopped
- * `make remove` -- remove container
-
-to get more information, run `make help`
-
 ## Troubleshooting
 
 if you cannot access any host besides localhost, most likely you have to specify CERN DNS by adding `--dns 137.138.17.5` to docker start options. e.g. for CentOS7 it should be specified in `/etc/systemd/system/multi-user.target.wants/docker.service` file.
