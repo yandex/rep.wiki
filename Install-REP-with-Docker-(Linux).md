@@ -8,14 +8,14 @@ To install REP it may take some time and courage since it depends on plenty of s
 
 ## Steps:
 
-    git clone https://github.com/yandex/rep.git
+    git clone https://github.com/yandex/rep.git --depth 1
     cd rep
-    [sudo] make [-e NOTEBOOKS=~/notebooks] run
+    sudo make [-e NOTEBOOKS=~/notebooks] run
     
 
 open <http://localhost:8888> in your browser (or use IP or your instead of `localhost`), you will see Jupyter dashboard with `rep-howto` directory there. If you've specified argument `-e NOTEBOOKS=<my_dir>` you will see `my_dir` in the Jupyter dashboard.
 
-  **NB**: if you don't like using `sudo`, just add your user to `docker` group (or `dockerroot` - depending on your Linux distribution) (e.g. ```usermod -G docker `whoami` ```)
+  **NB**: you need `sudo` to operate with docker. If you don't want to bother with it, just add your user to `docker` group (or `dockerroot` - depending on your Linux distribution) (e.g. ```usermod -G docker `whoami` ```)
    
 ## Troubleshooting
 
