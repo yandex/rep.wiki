@@ -4,8 +4,8 @@ There are several ways to install REP on your machine:
 [manual installation instructions](https://github.com/yandex/rep/wiki/Installing-manually) and then [manual start instructions](https://github.com/yandex/rep/wiki/Running-manually)
 
 We provide the [docker image](https://registry.hub.docker.com/u/yandex/rep/) with `REP` and all it's dependencies 
-* [install with Docker on Mac OS X, Windows](https://github.com/yandex/rep/wiki/Install-REP-with-Docker-(Mac-OS-X,-Windows))
-* [install with Docker on Linux](https://github.com/yandex/rep/wiki/Install-REP-with-Docker-(Linux))
+* [install with Docker on Mac OS X, Windows](https://github.com/yandex/rep/wiki/Install-REP-with-Docker-[Mac-OS-X,-Windows])
+* [install with Docker on Linux](https://github.com/yandex/rep/wiki/Install-REP-with-Docker-[Linux])
 
 ### First steps
 Follow [how-tos](http://nbviewer.ipython.org/github/yandex/rep/tree/master/howto/) to get started.
