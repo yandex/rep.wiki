@@ -1,21 +1,32 @@
 To install REP it may take some time and courage since it depends on plenty of stuff. To get to your data analytics experience quickly we've loaded docker images with all the necessary packages, so you just need to pull and run them.
 
-## Prerequisites:
+## Basic usage:
 
 1. install [Docker](http://docs.docker.com/installation/), 
 2. start `docker` daemon (`sudo service docker start`), and make sure it is running (`docker version`)
 3. make sure no application is using port 8888 (this is the default port that can be changed): (`netstat -anl|grep 8888` should return an empty result)
+4. run docker
+   ```
+   # by default, use notebooks folder in current dir.
+   export NOTEBOOKS=$(pwd)/notebooks
+   # for python3, use yandex/rep:0.6.6_py3
+   export DOCKER_IMAGE=yandex/rep:0.6.6
+   export PORT=8888
+   docker run -i -t --rm --volume $(NOTEBOOKS):/notebooks -p $(PORT):8888 $(DOCKER_IMAGE)
+   ```
 
-## Steps:
 
-    git clone https://github.com/yandex/rep.git --depth 1
-    cd rep
-    sudo make [-e NOTEBOOKS=~/notebooks][-e PYTHON=3][-e PORT=8000] run
-    
+5. open browser at localhost:8888 (or other port you used in `$PORT`)
 
-open <http://localhost:8888> in your browser (or use IP or your server instead of `localhost`), you will see Jupyter dashboard with `rep-howto` directory there. In case `-e NOTEBOOKS=<my_dir>` is specified you will see `my_dir` in the Jupyter dashboard. 
 
-## Container management
+## Building container yourself
+
+You can build container yourself after cloning repository
+```
+git clone https://github.com/yandex/rep.git --depth 1
+cd rep
+sudo make [-e NOTEBOOKS=~/notebooks][-e PYTHON=3][-e PORT=8000] run
+```
 
 * `make stop` -- stop running container
 * `make remove` -- remove container
