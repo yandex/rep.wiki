@@ -1,9 +1,10 @@
 # How to install REP at openstack 
 
 1. create instance with at least 2GB of RAM (the more the better). Use one of the modern images (Ubuntu 14+ or CentOS 7+ or CoreOS). (e.g. named `lhcb-pid.cern.ch`)
-2. login to the instance, [install Docker](https://docs.docker.com/engine/installation/centos/), make sure it runs, e.g. by `docker version` command
-3. clone this repository `git clone https://github.com/yandex/rep.git --depth 1`
-4. create environment file that would specify configuration of docker container, e.g.:
+2. login to the instance, [install Docker](https://docs.docker.com/engine/installation/centos/), 
+3. start docker daemon (`service docker start`), make sure it runs, e.g. by `docker version` command
+4. clone REP repository `git clone https://github.com/yandex/rep.git --depth 1`
+5. create environment file that would specify configuration of docker container, e.g.:
 
   ```
   cat << EOF > ~/rep/env.sh
@@ -12,6 +13,10 @@
   GENERATE_SSL_HOSTNAME=lhcb-pid.cern.ch
   EOF
   ```
+
+  `PASSWORD` - used for HTTP authorization
+  `GENERATE_SSL_HOSTNAME` - hostname to generate SSL certificate for
+
 5. change to `~/rep` directory and run `make -e ENV=env.sh -e PORT=443 run-daemon`
 6. open https://lhcb-pid.cern.ch in your browser
 
