@@ -12,7 +12,7 @@ To install REP it may take some time and courage since it depends on plenty of s
    # for python3, use yandex/rep:0.6.6_py3
    export DOCKER_IMAGE=yandex/rep:0.6.6
    export PORT=8888
-   docker run -i -t --rm --volume $(NOTEBOOKS):/notebooks -p $(PORT):8888 $(DOCKER_IMAGE)
+   docker run -i -t --rm --volume ${NOTEBOOKS}:/notebooks -p ${PORT}:8888 ${DOCKER_IMAGE}
    ```
 
 
